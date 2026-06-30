@@ -1,0 +1,102 @@
+=========================================
+Research Notes
+Ethical Hacking Task 02
+Network Scanning & Service Enumeration
+=========================================
+
+1. What is Nmap?
+
+Nmap (Network Mapper) is a free and open-source network scanning tool used by cybersecurity professionals, network administrators, and ethical hackers. It helps discover hosts, identify open ports, detect running services, determine service versions, and perform operating system fingerprinting. Nmap is widely used for security auditing, network inventory, and vulnerability assessment.
+
+------------------------------------------------------------
+
+2. Why is Network Scanning Important?
+
+Network scanning helps identify devices connected to a network and the services they expose. It allows security professionals to detect unnecessary open ports, identify potential security risks, verify system configurations, and improve the overall security posture of a network. Regular scanning helps organizations find weaknesses before attackers can exploit them.
+
+------------------------------------------------------------
+
+3. TCP vs UDP
+
+TCP (Transmission Control Protocol)
+- Connection-oriented protocol.
+- Reliable data delivery.
+- Performs error checking.
+- Commonly used for HTTP, HTTPS, SSH, FTP, and SMTP.
+
+UDP (User Datagram Protocol)
+- Connectionless protocol.
+- Faster but less reliable than TCP.
+- Does not guarantee delivery.
+- Commonly used for DNS, VoIP, online gaming, and video streaming.
+
+------------------------------------------------------------
+
+4. Port Scanning Techniques
+
+- TCP Connect Scan (-sT): Completes the full TCP handshake to determine whether a port is open.
+- SYN Scan (-sS): Also known as a half-open scan. It is faster and commonly used for stealth scanning.
+- UDP Scan (-sU): Scans UDP ports to identify UDP-based services.
+- Version Detection (-sV): Identifies the software and version running on open ports.
+- OS Detection (-O): Attempts to identify the operating system of the target.
+
+------------------------------------------------------------
+
+5. Service Enumeration
+
+Service enumeration is the process of identifying services running on open ports. It provides information about service names, versions, and configurations. This information helps security professionals determine whether a service is outdated, vulnerable, or unnecessarily exposed.
+
+------------------------------------------------------------
+
+6. Banner Grabbing
+
+Banner grabbing is a technique used to collect information from a network service. Many services provide banners containing software names, versions, or configuration details. This information can help identify outdated software and potential vulnerabilities.
+
+------------------------------------------------------------
+
+7. Common Network Ports
+
+20/21 - FTP - File Transfer Protocol
+22 - SSH - Secure remote login
+23 - Telnet - Remote login (unencrypted)
+25 - SMTP - Email transfer
+53 - DNS - Domain Name System
+80 - HTTP - Web traffic
+110 - POP3 - Email retrieval
+143 - IMAP - Email management
+443 - HTTPS - Secure web communication
+445 - SMB - File and printer sharing
+3389 - RDP - Remote Desktop Protocol
+
+------------------------------------------------------------
+
+8. Operating System Fingerprinting
+
+Operating system fingerprinting is the process of identifying a target's operating system by analyzing network responses. This helps security professionals understand the target environment and identify operating system-specific vulnerabilities. Nmap performs OS fingerprinting using the -O option.
+
+------------------------------------------------------------
+
+9. Vulnerability Assessment Basics
+
+A vulnerability assessment is the process of identifying, evaluating, and prioritizing security weaknesses in a system or network. It helps organizations discover outdated software, weak configurations, missing security patches, and exposed services before attackers can exploit them.
+
+------------------------------------------------------------
+
+10. Best Security Practices
+
+- Disable unnecessary services and ports.
+- Keep operating systems and software updated.
+- Use strong and unique passwords.
+- Enable firewalls to restrict unauthorized access.
+- Regularly perform security scans and vulnerability assessments.
+- Monitor systems for suspicious activity.
+- Use encrypted protocols such as SSH and HTTPS instead of Telnet or HTTP whenever possible.
+- Apply the principle of least privilege for user accounts.
+- Regularly back up important data.
+- Maintain proper documentation of network assets and security configurations.
+
+------------------------------------------------------------
+
+Summary
+
+This task provided practical experience with Nmap and demonstrated how network scanning helps identify hosts, open ports, running services, and operating system information. Understanding these concepts is essential for ethical hacking and defensive cybersecurity because it enables security professionals to identify potential attack surfaces and strengthen system security.
